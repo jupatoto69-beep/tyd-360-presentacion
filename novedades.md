@@ -1,0 +1,27 @@
+# Novedades del piloto
+
+## 0.24 · Exportación de video
+
+**Actualización obligatoria del piloto desde el 16 de diciembre de 2026.** Si recibes el aviso, actualiza antes de iniciar otra toma. Con internet, entra en **Mi cuenta → Buscar actualizaciones**. También puedes descargar el APK desde [Mi cuenta en la web](https://eventos.tydgroup.com.co/). Instálalo sobre la versión anterior para conservar los datos.
+
+Giro normal puede conservar la imagen original de la cámara cuando la toma es compatible y no lleva marco, marca de agua ni títulos. Para las composiciones con marcos, la marca de la Demo, Boomerang y Rampa 360, la app aprovecha el procesador gráfico del teléfono cuando está disponible.
+
+En **Rendimiento → Informe de soporte** puedes ver el método usado en cada toma. El promedio corresponde a la versión instalada. Si quieres comparar, graba dos tomas de siete segundos con el mismo movimiento, una sin marco y otra con tu marco habitual. Mide también cuánto tardas en poder compartir cada video.
+
+## 0.23 · Trabajo en cabina
+
+La app avisa cuando falta espacio o sube la temperatura del teléfono. Si una toma se interrumpe, revisa **Galería → Pendientes**. Puedes compartir un informe de rendimiento desde la aplicación.
+
+## 0.22 · Acceso por correo
+
+El registro incluye la confirmación del correo. **Olvidé mi contraseña** abre la recuperación desde el navegador. Revisa la carpeta de spam si no llega el código.
+
+## 0.21 · Demo y planes
+
+Las cuentas nuevas pueden probar la cabina en un teléfono con 10 exportaciones con marca de agua. Pro y Equipo permiten preparar el evento en la web y descargarlo en Android. Equipo permite trabajar con varios teléfonos según los cupos asignados.
+
+## 0.20 · Actualizaciones
+
+Puedes consultar las novedades desde la app y descargar el APK desde **Mi cuenta**. Termina las exportaciones pendientes antes de actualizar. Instala sobre la versión anterior para conservar los datos.
+
+[Guía de uso](guia-de-uso.md) · [Panel de eventos](https://eventos.tydgroup.com.co/)

@@ -2,11 +2,15 @@
 
 TYD 360 es el panel web y la aplicación Android de TYD Studios para operar una cabina de video 360. El equipo puede preparar un evento antes de llegar al lugar, descargarlo en el teléfono y usarlo durante la grabación.
 
-[Abre el panel de eventos](https://eventos.tydgroup.com.co/) · [Consulta la guía de uso](guia-de-uso.md)
+[Abre el panel de eventos](https://eventos.tydgroup.com.co/) · [Consulta la guía de uso](guia-de-uso.md) · [Novedades del piloto](novedades.md)
+
+## Prueba la cabina
+
+[Regístrate](https://eventos.tydgroup.com.co/?registro=1), confirma tu correo e inicia sesión en Android. La Demo permite guardar **10 videos con marca de agua en un teléfono**. Para probarla, elige **Evento improvisado** y usa un marco y una canción del celular.
 
 ## Qué puedes hacer
 
-- Preparar el nombre del evento, la duración de la toma, el marco y la música desde el navegador.
+- Preparar el nombre del evento, la duración de la toma, el marco y la música desde el navegador con Pro o Equipo.
 - Cargar un marco PNG transparente o GIF animado y revisar su vista previa.
 - Elegir el inicio y el final de la canción sobre su forma de onda. Puedes escuchar el fragmento y activar fundidos de entrada y salida.
 - Abrir el evento en Android con la misma cuenta. Una vez descargado, queda disponible en el teléfono para usarlo en cabina.
@@ -24,4 +28,4 @@ TYD 360 es el panel web y la aplicación Android de TYD Studios para operar una 
 
 Las capturas usan una cuenta y un evento de muestra.
 
-TYD Studios · Powered by Digital Respawn
+TYD Studios · Powered by [Digital Respawn](https://www.digitalrespawn.com.co/desarrollo-de-software/)

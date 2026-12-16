@@ -3,17 +3,25 @@
 ## Crear la cuenta
 
 1. Abre el [panel de eventos](https://eventos.tydgroup.com.co/) y pulsa **Crear cuenta**.
-2. Escribe tu nombre, elige un usuario y crea una contraseña de al menos 15 caracteres.
-3. Abre **Mi cuenta** en la aplicación Android e inicia sesión con el mismo usuario y contraseña. El botón **Crear cuenta** de Android también abre el registro web.
+2. Escribe tu correo y pide el código. Si tarda en llegar, revisa **Correo no deseado**. Completa el formulario con el código, tu nombre, un usuario y una contraseña de al menos 15 caracteres.
+3. En **Mi cuenta**, descarga el APK en el teléfono. Abre TYD 360 e inicia sesión con el mismo usuario y contraseña. Si necesitas recuperar el acceso, pulsa [Olvidé mi contraseña](https://eventos.tydgroup.com.co/?recuperar=1).
 
-## Preparar un evento
+## Primera grabación
+
+La primera vez puedes aceptar la prueba de rendimiento o dejarla para después. Al finalizar se aplica la configuración recomendada. En **Rendimiento** puedes cambiarla o repetir la prueba. Antes del evento, abre la aplicación con internet y revisa la vigencia del acceso sin conexión.
+
+Con la **Demo**, abre **Evento improvisado**, elige la duración y el montaje y añade un marco o una canción del teléfono. Pulsa **Ir a grabar**. Cuando termine el procesamiento, abre **Galería** para reproducir y compartir el video.
+
+La Demo permite 10 exportaciones con marca de agua en un teléfono. La prueba del equipo y las vistas previas no gastan exportaciones. Borrar un video guardado no devuelve el cupo. Al agotar las 10 puedes seguir viendo y compartiendo tus videos.
+
+## Preparar un evento en la web con Pro o Equipo
 
 1. En **Prepara tu evento**, escribe el nombre y elige una toma de 5, 7 o 9 segundos.
 2. Carga un PNG transparente o GIF animado. La vista del marco aparece debajo del formulario.
 3. Si vas a usar música, carga la canción y mueve los dos extremos de la forma de onda hasta marcar el fragmento. Pulsa **Escuchar fragmento** para revisarlo. Puedes activar los fundidos por separado.
 4. Pulsa **Guardar en mi cuenta** para abrir el evento desde Android. Usa **Descargar paquete** si quieres conservar una copia en archivo `.tyd`.
 
-Cada cuenta guarda un evento en el panel durante 30 días. Guardar otro reemplaza el que estaba en la web. Las copias que ya descargaste quedan en tu teléfono.
+Cada cuenta guarda un evento en el panel hasta 30 días. Guardar otro reemplaza el que estaba en la web. Las copias que ya descargaste quedan en tu teléfono.
 
 ## Llevar el evento a la cabina
 
@@ -22,4 +30,12 @@ Cada cuenta guarda un evento en el panel durante 30 días. Guardar otro reemplaz
 3. Elige el montaje y pulsa **Ir a grabar**. Puedes manejar la plataforma física con su propio control remoto.
 4. Abre **Galería** para revisar el video y compartirlo desde el teléfono.
 
-Para un evento de última hora, elige **Evento improvisado** y configura el marco y la música directamente en Android.
+Si tu plan y tu teléfono permiten procesar una toma mientras grabas la siguiente, espera a que se habilite el botón de grabación. Si el equipo se calienta o queda poco espacio, sigue el aviso de la aplicación.
+
+## Revisar una exportación
+
+Si una toma quedó interrumpida, entra con la misma cuenta y revisa **Galería → Pendientes**. Si aparece **Reintentar**, úsalo antes de descartar el original.
+
+Abre **Rendimiento → Informe de soporte** para consultar el tiempo de cada exportación. La espera en cola es adicional. Desde la 0.24 verás **Directa** cuando se conserva el video de la cámara, **GPU** cuando interviene el procesador gráfico y **Compatible** cuando el equipo usa el método anterior. La aplicación elige el método por toma.
+
+Para pedir ayuda, revisa el informe y pulsa **Compartir**. Tú eliges a quién enviarlo. **Borrar** en esta pantalla elimina el historial de diagnóstico de tu cuenta en el teléfono y conserva tus videos.
