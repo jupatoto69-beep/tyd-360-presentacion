@@ -12,7 +12,9 @@ En **Rendimiento → Informe de soporte** puedes ver el método usado en cada to
 
 En una prueba del piloto con tres giros de 7 segundos sin marco ni música, Android registró cada video en la galería en el mismo segundo en que terminaba la toma. Los tres quedaron disponibles antes de empezar la grabación siguiente. El reloj de la galería tiene precisión de un segundo. La espera puede variar con el teléfono y el montaje.
 
-Antes del evento, repite la prueba con la música y el marco que usarás. Abre cada video en la galería y comprueba la orientación, el movimiento y el audio. Si vas a compartirlo por Drive, mide también cuánto tarda en llegar al destino.
+En otra tanda con **Boomerang, GIF animado y música**, las tres tomas de 7 segundos produjeron videos de casi 14 segundos a 30 FPS. La espera estimada para verlos en la galería fue de 5 a 6 segundos tras cada grabación. Ese tiempo corresponde al equipo probado y puede cambiar con el montaje.
+
+Antes del evento, repite la prueba con la música y el marco que usarás. Elige el montaje en Android después de abrir el evento. Abre cada video en la galería y comprueba la orientación, el movimiento y el audio. Si vas a compartirlo por Drive, mide también cuánto tarda en llegar al destino.
 
 ## 0.23 · Trabajo en cabina
 
