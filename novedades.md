@@ -14,6 +14,8 @@ En una prueba del piloto con tres giros de 7 segundos sin marco ni música, Andr
 
 En otra tanda con **Boomerang, GIF animado y música**, las tres tomas de 7 segundos produjeron videos de casi 14 segundos a 30 FPS. La espera estimada para verlos en la galería fue de 5 a 6 segundos tras cada grabación. Ese tiempo corresponde al equipo probado y puede cambiar con el montaje.
 
+Con **Rampa 360**, el mismo GIF y la misma música, tres grabaciones de 7 segundos dieron videos de unos 9 segundos a 30 FPS. Cada video apareció en la galería unos 5 segundos después de grabar. El marco siguió animado durante la reversa.
+
 Antes del evento, repite la prueba con la música y el marco que usarás. Elige el montaje en Android después de abrir el evento. Abre cada video en la galería y comprueba la orientación, el movimiento y el audio. Si vas a compartirlo por Drive, mide también cuánto tarda en llegar al destino.
 
 ## 0.23 · Trabajo en cabina
