@@ -18,6 +18,12 @@ Con **Rampa 360**, el mismo GIF y la misma música, tres grabaciones de 7 segund
 
 Antes del evento, repite la prueba con la música y el marco que usarás. Elige el montaje en Android después de abrir el evento. Abre cada video en la galería y comprueba la orientación, el movimiento y el audio. Si vas a compartirlo por Drive, mide también cuánto tarda en llegar al destino.
 
+### Veinte exportaciones seguidas
+
+En un POCO X6 Pro probamos los tres montajes con clips generados de 5, 7 y 9 segundos, música y marcos PNG y GIF. Los 20 videos se exportaron en 3 minutos y 55 segundos en total. El teléfono pudo leer la imagen y el audio completos en los 20 archivos.
+
+La cámara quedó apagada durante el ensayo. Para saber si puedes atender al siguiente grupo sin esperas, fíjate en cuándo vuelve a estar disponible el botón de grabar y cuándo puedes compartir el video anterior. Son dos tiempos distintos.
+
 ## 0.23 · Trabajo en cabina
 
 La app avisa cuando falta espacio o sube la temperatura del teléfono. Si una toma se interrumpe, revisa **Galería → Pendientes**. Puedes compartir un informe de rendimiento desde la aplicación.
