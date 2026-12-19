@@ -8,6 +8,12 @@ Giro normal puede conservar la imagen original de la cámara cuando la toma es c
 
 En **Rendimiento → Informe de soporte** puedes ver el método usado en cada toma. El promedio corresponde a la versión instalada. Si quieres comparar, graba dos tomas de siete segundos con el mismo movimiento, una sin marco y otra con tu marco habitual. Mide también cuánto tardas en poder compartir cada video.
 
+### Prueba de tres tomas seguidas
+
+En una prueba del piloto con tres giros de 7 segundos sin marco ni música, Android registró cada video en la galería en el mismo segundo en que terminaba la toma. Los tres quedaron disponibles antes de empezar la grabación siguiente. El reloj de la galería tiene precisión de un segundo. La espera puede variar con el teléfono y el montaje.
+
+Antes del evento, repite la prueba con la música y el marco que usarás. Abre cada video en la galería y comprueba la orientación, el movimiento y el audio. Si vas a compartirlo por Drive, mide también cuánto tarda en llegar al destino.
+
 ## 0.23 · Trabajo en cabina
 
 La app avisa cuando falta espacio o sube la temperatura del teléfono. Si una toma se interrumpe, revisa **Galería → Pendientes**. Puedes compartir un informe de rendimiento desde la aplicación.
