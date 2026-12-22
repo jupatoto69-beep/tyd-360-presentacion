@@ -22,7 +22,7 @@ Si TYD te confirmó una activación, abre **Mi cuenta → Validar sesión** con 
 
 Antes de cambiar de teléfono, conéctate a internet y entra en **Mi cuenta → Validar sesión**. Comprueba en la web que el número de exportaciones usadas coincida. Si todavía aparecen menos, conserva la instalación y vuelve a validar. La sincronización del saldo no transfiere tus videos. Guarda una copia de los que quieras conservar.
 
-## Elegir un marco en la 0.29 · En pruebas
+## Elegir un marco en la 0.29
 
 En **Evento improvisado**, abre **Personalizar evento → Biblioteca de marcos**. Elige la temática y toca la miniatura o el nombre. Cada colección trae cinco marcos fijos y tres animados. Puedes ver el movimiento en la biblioteca y revisar el diseño con **Ver marco** antes de grabar.
 

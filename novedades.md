@@ -1,6 +1,8 @@
 # Novedades del piloto
 
-## 0.29 · Marcos para eventos · En pruebas
+## 0.29 · Marcos para eventos · Obligatoria
+
+Publicada el 22 de diciembre de 2026. Cuando recibas el aviso, instala la actualización antes de grabar otra toma. Descarga el APK desde [Mi cuenta](https://eventos.tydgroup.com.co/) e instálalo sin desinstalar la versión anterior.
 
 La biblioteca de Evento improvisado reúne 20 marcos fijos y 12 animados. Puedes elegir entre Celebración, Cumpleaños, Boda y Otros eventos. Las miniaturas muestran el movimiento antes de grabar. La marca de la Demo ahora incluye el logo de TYD.
 
@@ -8,11 +10,11 @@ La biblioteca de Evento improvisado reúne 20 marcos fijos y 12 animados. Puedes
 
 Las imágenes muestran un instante de cada animación. El símbolo ▶ identifica los animados.
 
-## 0.28 · Avisos de vencimiento · En pruebas
+## 0.28 · Avisos de vencimiento · Incluidos en la 0.29
 
-La cabina distinguirá entre el vencimiento del plan y el del permiso para trabajar sin internet. También estamos probando solicitudes de plan y renovaciones desde la web.
+La cabina distingue entre el vencimiento del plan y el del permiso para trabajar sin internet. También estamos probando solicitudes de plan y renovaciones desde la web.
 
-## 0.27 · Comparación de planes · Disponible
+## 0.27 · Comparación de planes · Versión anterior
 
 Actualización opcional del 22 de diciembre de 2026 para quienes usan la 0.24 o una versión posterior.
 
@@ -20,7 +22,7 @@ En **Mi cuenta → Comparar planes** puedes consultar qué incluye Demo, Pro y E
 
 [Ver la pantalla de planes en Android](capturas/planes-027.png)
 
-## 0.26 · Saldo de la Demo · Disponible
+## 0.26 · Saldo de la Demo · Versión anterior
 
 Actualización opcional del 22 de diciembre de 2026 para quienes ya usan la 0.24 o la 0.25.
 
