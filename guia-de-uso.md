@@ -14,6 +14,10 @@ Con la **Demo**, abre **Evento improvisado**, elige la duración y el montaje y 
 
 La Demo permite 10 exportaciones con marca de agua en un teléfono. La prueba del equipo y las vistas previas no gastan exportaciones. Borrar un video guardado no devuelve el cupo. Al agotar las 10 puedes seguir viendo y compartiendo tus videos.
 
+Pro habilita un teléfono, la preparación del evento en la web y la exportación sin la marca de la Demo. Equipo permite usar varios teléfonos con una cuenta y un evento web compartido. Cada teléfono conserva sus propios videos. La cola depende del rendimiento del equipo.
+
+Si TYD te confirmó una activación, abre **Mi cuenta → Validar sesión** con internet y comprueba que aparezca el plan antes del evento.
+
 Antes de cambiar de teléfono, conéctate a internet y entra en **Mi cuenta → Validar sesión**. Comprueba en la web que el número de exportaciones usadas coincida. Si todavía aparecen menos, conserva la instalación y vuelve a validar. La sincronización del saldo no transfiere tus videos. Guarda una copia de los que quieras conservar.
 
 ## Preparar un evento en la web con Pro o Equipo

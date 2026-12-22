@@ -1,6 +1,14 @@
 # Novedades del piloto
 
-## 0.26 · Saldo de la Demo · En pruebas
+## 0.27 · Comparación de planes · En pruebas
+
+En **Mi cuenta → Comparar planes** podrás consultar qué incluye Demo, Pro y Equipo y comprobar tu plan actual. Puedes comparar sin conexión con una sesión vigente. Esta consulta no cambia el plan ni consume exportaciones.
+
+[Ver la pantalla de planes en Android](capturas/planes-027.png)
+
+## 0.26 · Saldo de la Demo · Disponible
+
+Actualización opcional del 22 de diciembre de 2026 para quienes ya usan la 0.24 o la 0.25.
 
 La cabina indica si quedan exportaciones por sincronizar con la web. Si trabajaste sin señal, abre **Mi cuenta → Validar sesión** con internet antes de cambiar de teléfono. Los videos se quedan en el equipo.
 
