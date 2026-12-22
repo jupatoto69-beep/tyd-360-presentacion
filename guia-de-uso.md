@@ -14,6 +14,8 @@ Con la **Demo**, abre **Evento improvisado**, elige la duración y el montaje y 
 
 La Demo permite 10 exportaciones con marca de agua en un teléfono. La prueba del equipo y las vistas previas no gastan exportaciones. Borrar un video guardado no devuelve el cupo. Al agotar las 10 puedes seguir viendo y compartiendo tus videos.
 
+Antes de cambiar de teléfono, conéctate a internet y entra en **Mi cuenta → Validar sesión**. Comprueba en la web que el número de exportaciones usadas coincida. Si todavía aparecen menos, conserva la instalación y vuelve a validar. La sincronización del saldo no transfiere tus videos. Guarda una copia de los que quieras conservar.
+
 ## Preparar un evento en la web con Pro o Equipo
 
 1. En **Prepara tu evento**, escribe el nombre y elige una toma de 5, 7 o 9 segundos.

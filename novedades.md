@@ -1,6 +1,12 @@
 # Novedades del piloto
 
-## 0.25 · Recuperación de videos · En pruebas
+## 0.26 · Saldo de la Demo · En pruebas
+
+La cabina indica si quedan exportaciones por sincronizar con la web. Si trabajaste sin señal, abre **Mi cuenta → Validar sesión** con internet antes de cambiar de teléfono. Los videos se quedan en el equipo.
+
+## 0.25 · Recuperación de videos · Disponible
+
+Actualización opcional del 22 de diciembre de 2026 para quienes ya usan la 0.24. Si tienes una versión anterior a la 0.24, actualiza antes de grabar.
 
 Si la app se cierra mientras guarda un video, vuelve a entrar con la misma cuenta. La cabina revisa qué quedó en la galería. Si el video ya estaba listo, evita guardar una segunda copia. Si faltó espacio, conserva la toma para que puedas liberar almacenamiento y reintentar desde **Galería → Pendientes**.
 
