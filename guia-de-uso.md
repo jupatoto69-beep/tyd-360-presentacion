@@ -22,6 +22,16 @@ Si TYD te confirmó una activación, abre **Mi cuenta → Validar sesión** con 
 
 Antes de cambiar de teléfono, conéctate a internet y entra en **Mi cuenta → Validar sesión**. Comprueba en la web que el número de exportaciones usadas coincida. Si todavía aparecen menos, conserva la instalación y vuelve a validar. La sincronización del saldo no transfiere tus videos. Guarda una copia de los que quieras conservar.
 
+## Revisar antes de grabar · 0.30 en pruebas
+
+Al configurar una toma o abrir un evento preparado, pulsa **Revisar antes de grabar** debajo de **Ir a grabar**. Puedes hacerlo sin gastar exportaciones de la Demo. Los avisos aparecen primero.
+
+- Si la música termina antes del video, amplía el fragmento o elige un montaje más corto. Una toma de siete segundos en Boomerang dura cerca de catorce segundos antes de sumar la entrada y la salida.
+- Si un archivo no abre, reemplázalo o quítalo. Para cambiar la canción de un evento preparado, corrige la selección en la web y vuelve a descargar el evento.
+- Comprueba la fecha de acceso sin conexión, el espacio libre, los pendientes y la temperatura. Si el permiso de cámara está pendiente, concédelo al grabar.
+
+Cierra la revisión y repítela después de cualquier cambio. El resultado refleja ese momento. Antes del evento haz una toma corta y revisa el video con sonido en la galería.
+
 ## Elegir un marco en la 0.29
 
 En **Evento improvisado**, abre **Personalizar evento → Biblioteca de marcos**. Elige la temática y toca la miniatura o el nombre. Cada colección trae cinco marcos fijos y tres animados. Puedes ver el movimiento en la biblioteca y revisar el diseño con **Ver marco** antes de grabar.

@@ -1,5 +1,13 @@
 # Novedades del piloto
 
+## 0.30 · Revisión del evento · En pruebas
+
+**Revisar antes de grabar** comprueba si abren los archivos de la toma y avisa si la música podría terminar antes del video. También muestra el espacio libre, la temperatura del equipo, el permiso de cámara y la vigencia del acceso sin conexión. Es opcional y no descuenta exportaciones de la Demo.
+
+También se corrigió un redondeo que podía acortar algunas tomas con intervalos irregulares entre fotogramas.
+
+[Ver la revisión del evento](capturas/revision-030.png)
+
 ## 0.29 · Marcos para eventos · Obligatoria
 
 Publicada el 22 de diciembre de 2026. Cuando recibas el aviso, instala la actualización antes de grabar otra toma. Descarga el APK desde [Mi cuenta](https://eventos.tydgroup.com.co/) e instálalo sin desinstalar la versión anterior.
