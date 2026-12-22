@@ -1,8 +1,14 @@
 # Novedades del piloto
 
-## 0.27 · Comparación de planes · En pruebas
+## 0.28 · Avisos de vencimiento · En pruebas
 
-En **Mi cuenta → Comparar planes** podrás consultar qué incluye Demo, Pro y Equipo y comprobar tu plan actual. Puedes comparar sin conexión con una sesión vigente. Esta consulta no cambia el plan ni consume exportaciones.
+La cabina distinguirá entre el vencimiento del plan y el del permiso para trabajar sin internet. También estamos probando solicitudes de plan y renovaciones desde la web.
+
+## 0.27 · Comparación de planes · Disponible
+
+Actualización opcional del 22 de diciembre de 2026 para quienes usan la 0.24 o una versión posterior.
+
+En **Mi cuenta → Comparar planes** puedes consultar qué incluye Demo, Pro y Equipo y comprobar tu plan actual. Puedes comparar sin conexión con una sesión vigente. Esta consulta no cambia el plan ni consume exportaciones.
 
 [Ver la pantalla de planes en Android](capturas/planes-027.png)
 
