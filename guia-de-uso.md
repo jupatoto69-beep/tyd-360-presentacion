@@ -34,7 +34,9 @@ Si tu plan y tu teléfono permiten procesar una toma mientras grabas la siguient
 
 ## Revisar una exportación
 
-Si una toma quedó interrumpida, entra con la misma cuenta y revisa **Galería → Pendientes**. Si aparece **Reintentar**, úsalo antes de descartar el original.
+Si la app se cierra mientras guarda un video, ábrela con la misma cuenta y revisa **Galería → Pendientes**. Espera si la toma sigue en cola. Si aparece **Reintentar**, comprueba primero que haya espacio libre y pulsa esa opción. Reproduce el video antes de entregarlo.
+
+Si el cierre ocurrió mientras la cámara aún grababa, el archivo puede estar incompleto. **Descartar toma** elimina el original pendiente. Úsalo solo si ya comprobaste que puedes prescindir de él.
 
 Abre **Rendimiento → Informe de soporte** para consultar el tiempo de cada exportación. La espera en cola es adicional. Desde la 0.24 verás **Directa** cuando se conserva el video de la cámara, **GPU** cuando interviene el procesador gráfico y **Compatible** cuando el equipo usa el método anterior. La aplicación elige el método por toma.
 

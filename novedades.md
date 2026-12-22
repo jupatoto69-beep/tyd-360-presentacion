@@ -1,5 +1,11 @@
 # Novedades del piloto
 
+## 0.25 · Recuperación de videos · En pruebas
+
+Si la app se cierra mientras guarda un video, vuelve a entrar con la misma cuenta. La cabina revisa qué quedó en la galería. Si el video ya estaba listo, evita guardar una segunda copia. Si faltó espacio, conserva la toma para que puedas liberar almacenamiento y reintentar desde **Galería → Pendientes**.
+
+La versión disponible para los operadores se puede consultar en **Mi cuenta → Buscar actualizaciones**.
+
 ## 0.24 · Exportación de video
 
 **Actualización obligatoria del piloto desde el 16 de diciembre de 2026.** Si recibes el aviso, actualiza antes de iniciar otra toma. Con internet, entra en **Mi cuenta → Buscar actualizaciones**. También puedes descargar el APK desde [Mi cuenta en la web](https://eventos.tydgroup.com.co/). Instálalo sobre la versión anterior para conservar los datos.
