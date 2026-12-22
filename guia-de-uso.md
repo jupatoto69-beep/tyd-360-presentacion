@@ -22,6 +22,19 @@ Si TYD te confirmó una activación, abre **Mi cuenta → Validar sesión** con 
 
 Antes de cambiar de teléfono, conéctate a internet y entra en **Mi cuenta → Validar sesión**. Comprueba en la web que el número de exportaciones usadas coincida. Si todavía aparecen menos, conserva la instalación y vuelve a validar. La sincronización del saldo no transfiere tus videos. Guarda una copia de los que quieras conservar.
 
+## Elegir un marco en la 0.29 · En pruebas
+
+En **Evento improvisado**, abre **Personalizar evento → Biblioteca de marcos**. Elige la temática y toca la miniatura o el nombre. Cada colección trae cinco marcos fijos y tres animados. Puedes ver el movimiento en la biblioteca y revisar el diseño con **Ver marco** antes de grabar.
+
+| Colección | Fijos | Animados |
+| --- | --- | --- |
+| Celebración | Brindis, Carnaval, Máscaras, Estelar y Terraza | Medianoche, Disco y Bengalas |
+| Cumpleaños | Pastel, Regalos, Arcoíris, Dulce rosa y Velitas | Piñata, Órbita y Globos |
+| Boda | Alianzas, Olivo, Perlas, Art déco y Jardín | Pétalos, Luz de luna y Promesa |
+| Otros eventos | Graduación, Premiere, Tropical, Estadio y Pasarela | Concierto, Gala y Neón |
+
+Los diseños vienen en la aplicación. Si ya tenías un marco guardado, se conserva hasta que elijas otro. Para usar tu propio diseño, pulsa **Importar PNG o GIF**. La Demo añade el logo de TYD y la etiqueta DEMO al guardar el video, incluso sin marco.
+
 ## Preparar un evento en la web con Pro o Equipo
 
 1. En **Prepara tu evento**, escribe el nombre y elige una toma de 5, 7 o 9 segundos.

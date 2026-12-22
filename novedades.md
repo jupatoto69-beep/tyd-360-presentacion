@@ -1,5 +1,13 @@
 # Novedades del piloto
 
+## 0.29 · Marcos para eventos · En pruebas
+
+La biblioteca de Evento improvisado reúne 20 marcos fijos y 12 animados. Puedes elegir entre Celebración, Cumpleaños, Boda y Otros eventos. Las miniaturas muestran el movimiento antes de grabar. La marca de la Demo ahora incluye el logo de TYD.
+
+[Celebración](capturas/0.29/tyd-marcos-CELEBRACION.png) · [Cumpleaños](capturas/0.29/tyd-marcos-CUMPLEANOS.png) · [Boda](capturas/0.29/tyd-marcos-BODA.png) · [Otros eventos](capturas/0.29/tyd-marcos-EVENTO.png) · [Marca de la Demo](capturas/0.29/tyd-marca-demo.png)
+
+Las imágenes muestran un instante de cada animación. El símbolo ▶ identifica los animados.
+
 ## 0.28 · Avisos de vencimiento · En pruebas
 
 La cabina distinguirá entre el vencimiento del plan y el del permiso para trabajar sin internet. También estamos probando solicitudes de plan y renovaciones desde la web.
