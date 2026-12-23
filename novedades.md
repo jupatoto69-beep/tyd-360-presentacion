@@ -1,5 +1,9 @@
 # Novedades del piloto
 
+## 0.31 · En pruebas
+
+El pase Evento permite elegir una jornada de 24 horas en un teléfono. Premium admite cinco teléfonos y Empresa se ajusta a los cupos acordados. Estamos probando galerías con el logo del cliente, un enlace y un QR por evento. Sigue pendiente la publicación.
+
 ## 0.30 · Revisión del evento · En pruebas
 
 **Revisar antes de grabar** comprueba si abren los archivos de la toma y avisa si la música podría terminar antes del video. También muestra el espacio libre, la temperatura del equipo, el permiso de cámara y la vigencia del acceso sin conexión. Es opcional y no descuenta exportaciones de la Demo.
