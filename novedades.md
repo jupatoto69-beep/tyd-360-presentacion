@@ -2,7 +2,7 @@
 
 ## 0.31 · En pruebas
 
-El pase Evento permite elegir una jornada de 24 horas en un teléfono. Premium admite cinco teléfonos y Empresa se ajusta a los cupos acordados. Estamos probando galerías con el logo del cliente, un enlace y un QR por evento. Sigue pendiente la publicación.
+El pase Evento permite elegir una jornada de 24 horas en un teléfono. Premium admite cinco teléfonos y Empresa se ajusta a los cupos acordados. Los videos se guardan en el celular y se entregan desde **Galería → Compartir**. La publicación sigue pendiente.
 
 ## 0.30 · Revisión del evento · En pruebas
 

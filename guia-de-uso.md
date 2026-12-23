@@ -1,10 +1,10 @@
 # Guía de uso de TYD 360
 
-## Pase y galería · Próxima versión en pruebas
+## Pase Evento y entrega de videos · 0.31 en pruebas
 
-Para un evento puntual, elige la hora de inicio en Colombia. Cuando TYD confirme la solicitud, valida la sesión del teléfono dentro de las 24 horas previas. Si lo reinicias vuelve a validar con internet. Podrás preparar el montaje en Android y grabar sin marca durante el pase.
+Elige la fecha y la hora de inicio en Colombia al solicitar el pase. Puedes cambiar la fecha una vez si faltan más de 24 horas para ambos horarios. Cuando TYD apruebe la solicitud, valida la sesión del teléfono durante las 24 horas previas. Si lo reinicias, vuelve a validar con internet. Prepara el montaje en Android y graba sin marca durante las 24 horas del pase.
 
-En la prueba de Premium, abre **Mi cuenta → Galerías de invitados** en la web. Elige el nombre y el color, añade el logo PNG y selecciona los MP4 autorizados. Revisa la vista de invitados antes de compartir el enlace o imprimir el QR. Cualquiera que reciba el enlace podrá ver y descargar el contenido durante 30 días desde la creación. Puedes cerrar la galería antes. Conserva los originales en el teléfono.
+En Premium puedes vincular cinco teléfonos. Cada uno conserva sus propios videos. Para entregar una toma, abre **Galería**, revisa el video y pulsa **Compartir**. Conserva una copia antes de borrar archivos o cambiar de equipo. La preparación web del evento solo transfiere la configuración, el marco y la música.
 
 ## Crear la cuenta
 
