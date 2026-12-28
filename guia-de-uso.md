@@ -1,20 +1,20 @@
 # Guía de uso de TYD 360
 
-## Actualización opcional 0.31
+## Actualización opcional 0.32.1
 
 Descarga la actualización desde [Mi cuenta](https://eventos.tydgroup.com.co/). Conserva la instalación actual y espera a terminar el evento. La actualización mantiene el plan de la cuenta.
 
 ## Pase Evento y entrega de videos
 
-Las nuevas opciones dependen de su habilitación en el panel. Si aún no ves la solicitud de un pase, consulta al equipo del piloto.
+Abre el [comparador de planes](https://eventos.tydgroup.com.co/planes.html) y elige cuántos teléfonos usarás. Para solicitar un plan, entra con tu cuenta de operador y pulsa **Solicitar o renovar un plan**. Revisa la vigencia y el valor en USD antes de enviar. TYD revisa la solicitud manualmente. Enviarla no genera cargos.
 
 Cuando solicites el pase, elige la fecha y la hora de inicio en la zona horaria de tu dispositivo. Si viajas, revisa el horario local al llegar. El pase conserva las 24 horas de duración. Puedes cambiar la fecha una vez si faltan más de 24 horas para ambos horarios. Cuando TYD apruebe la solicitud, valida la sesión del teléfono durante las 24 horas previas. Si lo reinicias, vuelve a validar con internet. Prepara el montaje en Android y graba sin marca durante las 24 horas del pase.
 
 En Premium puedes vincular cinco teléfonos. Cada uno conserva sus propios videos. Para entregar una toma, abre **Galería**, revisa el video y pulsa **Compartir**. Conserva una copia antes de borrar archivos o cambiar de equipo. La preparación web del evento solo transfiere la configuración, el marco y la música.
 
-## Soporte · 0.32 en pruebas
+## Soporte y privacidad
 
-En el acceso o en **Mi cuenta**, pulsa **Soporte por WhatsApp**. Verifica el contacto y elige **Abrir WhatsApp** o **Cancelar**. El chat se abre sin adjuntos. En **Rendimiento → Informe de soporte** puedes revisar los tiempos y decidir si quieres compartir el informe. La espera en cola se mide aparte del procesamiento. Evita enviar claves, códigos o videos de los invitados.
+Consulta la [ayuda en cabina](https://eventos.tydgroup.com.co/ayuda.html) para revisar una exportación pendiente o recuperar el acceso. En la pantalla de acceso o en **Mi cuenta**, pulsa **Soporte por WhatsApp**. Verifica el contacto y elige **Abrir WhatsApp** o **Cancelar**. El chat se abre sin adjuntos. En **Rendimiento → Informe de soporte** puedes revisar los tiempos y decidir si quieres compartir el informe. La espera en cola se mide aparte del procesamiento. Evita enviar claves, códigos o videos de los invitados.
 
 Antes de iniciar sesión también puedes consultar **Privacidad y uso del piloto**. Si no ves el botón, desliza la pantalla hacia arriba.
 

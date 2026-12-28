@@ -1,10 +1,18 @@
 # Novedades del piloto
 
-## 0.32.1 · En pruebas
+## 0.33 · En pruebas
+
+Desde Comparar planes puedes volver a verificar tu plan con internet. Mi cuenta muestra la última validación. La verificación del teléfono no añade días ni genera cargos.
+
+[Ver la pantalla de verificación de plan](capturas/verificar-plan-033.png)
+
+## 0.32.1 · Opcional desde el 28 de diciembre de 2026
 
 Los pases consecutivos avisan cuándo validar el siguiente permiso. Los horarios se muestran en la hora local de tu teléfono. Si cambias de zona horaria, el pase conserva su inicio y sus 24 horas de duración. En Rendimiento puedes comparar los tiempos de la última exportación, la más lenta y el promedio. En Mi cuenta se puede abrir soporte por WhatsApp sin adjuntar datos automáticamente.
 
-## 0.31 · Opcional desde el 28 de diciembre de 2026
+La web ahora incluye el [comparador de planes](https://eventos.tydgroup.com.co/planes.html), las solicitudes con aprobación manual y la [guía de ayuda](https://eventos.tydgroup.com.co/ayuda.html).
+
+## 0.31 · Versión anterior
 
 El pase Evento permite elegir una jornada de 24 horas en un teléfono. Premium admite cinco teléfonos y Empresa se ajusta a los cupos acordados. Los videos se guardan en el celular y se entregan desde **Galería → Compartir**. La app reconoce estos planes cuando TYD los habilita en tu cuenta. Actualizar no cambia tu licencia. La versión mínima sigue siendo la 0.29.
 
