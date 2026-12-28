@@ -1,10 +1,22 @@
 # Guía de uso de TYD 360
 
-## Pase Evento y entrega de videos · 0.31 en pruebas
+## Actualización opcional 0.31
+
+Descarga la actualización desde [Mi cuenta](https://eventos.tydgroup.com.co/). Conserva la instalación actual y espera a terminar el evento. La actualización mantiene el plan de la cuenta.
+
+## Pase Evento y entrega de videos
+
+Las nuevas opciones dependen de su habilitación en el panel. Si aún no ves la solicitud de un pase, consulta al equipo del piloto.
 
 Elige la fecha y la hora de inicio en Colombia al solicitar el pase. Puedes cambiar la fecha una vez si faltan más de 24 horas para ambos horarios. Cuando TYD apruebe la solicitud, valida la sesión del teléfono durante las 24 horas previas. Si lo reinicias, vuelve a validar con internet. Prepara el montaje en Android y graba sin marca durante las 24 horas del pase.
 
 En Premium puedes vincular cinco teléfonos. Cada uno conserva sus propios videos. Para entregar una toma, abre **Galería**, revisa el video y pulsa **Compartir**. Conserva una copia antes de borrar archivos o cambiar de equipo. La preparación web del evento solo transfiere la configuración, el marco y la música.
+
+## Soporte · 0.32 en pruebas
+
+En el acceso o en **Mi cuenta**, pulsa **Soporte por WhatsApp**. Verifica el contacto y elige **Abrir WhatsApp** o **Cancelar**. El chat se abre sin adjuntos. En **Rendimiento → Informe de soporte** puedes revisar los tiempos y decidir si quieres compartir el informe. La espera en cola se mide aparte del procesamiento. Evita enviar claves, códigos o videos de los invitados.
+
+Si tienes dos pases seguidos, conecta el teléfono durante el primero y verifica que aparezca el permiso descargado del siguiente. Si reinicias el equipo, valida la sesión otra vez.
 
 ## Crear la cuenta
 
@@ -28,7 +40,7 @@ Si TYD te confirmó una activación, abre **Mi cuenta → Validar sesión** con 
 
 Antes de cambiar de teléfono, conéctate a internet y entra en **Mi cuenta → Validar sesión**. Comprueba en la web que el número de exportaciones usadas coincida. Si todavía aparecen menos, conserva la instalación y vuelve a validar. La sincronización del saldo no transfiere tus videos. Guarda una copia de los que quieras conservar.
 
-## Revisar antes de grabar · 0.30 en pruebas
+## Revisar antes de grabar · Incluido en la 0.31
 
 Al configurar una toma o abrir un evento preparado, pulsa **Revisar antes de grabar** debajo de **Ir a grabar**. Puedes hacerlo sin gastar exportaciones de la Demo. Los avisos aparecen primero.
 

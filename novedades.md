@@ -1,10 +1,14 @@
 # Novedades del piloto
 
-## 0.31 · En pruebas
+## 0.32 · En pruebas
 
-El pase Evento permite elegir una jornada de 24 horas en un teléfono. Premium admite cinco teléfonos y Empresa se ajusta a los cupos acordados. Los videos se guardan en el celular y se entregan desde **Galería → Compartir**. La publicación sigue pendiente.
+Los pases consecutivos avisan cuándo validar el siguiente permiso. El horario se muestra en hora de Colombia. En Rendimiento puedes comparar los tiempos de la última exportación, la más lenta y el promedio. En Mi cuenta se puede abrir soporte por WhatsApp sin adjuntar datos automáticamente.
 
-## 0.30 · Revisión del evento · En pruebas
+## 0.31 · Opcional desde el 28 de diciembre de 2026
+
+El pase Evento permite elegir una jornada de 24 horas en un teléfono. Premium admite cinco teléfonos y Empresa se ajusta a los cupos acordados. Los videos se guardan en el celular y se entregan desde **Galería → Compartir**. La app reconoce estos planes cuando TYD los habilita en tu cuenta. Actualizar no cambia tu licencia. La versión mínima sigue siendo la 0.29.
+
+## 0.30 · Revisión del evento · Incluida en la 0.31
 
 **Revisar antes de grabar** comprueba si abren los archivos de la toma y avisa si la música podría terminar antes del video. También muestra el espacio libre, la temperatura del equipo, el permiso de cámara y la vigencia del acceso sin conexión. Es opcional y no descuenta exportaciones de la Demo.
 
