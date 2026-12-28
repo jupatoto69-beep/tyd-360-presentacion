@@ -16,6 +16,10 @@ En Premium puedes vincular cinco teléfonos. Cada uno conserva sus propios video
 
 En el acceso o en **Mi cuenta**, pulsa **Soporte por WhatsApp**. Verifica el contacto y elige **Abrir WhatsApp** o **Cancelar**. El chat se abre sin adjuntos. En **Rendimiento → Informe de soporte** puedes revisar los tiempos y decidir si quieres compartir el informe. La espera en cola se mide aparte del procesamiento. Evita enviar claves, códigos o videos de los invitados.
 
+Antes de iniciar sesión también puedes consultar **Privacidad y uso del piloto**. Si no ves el botón, desliza la pantalla hacia arriba.
+
+<img src="capturas/acceso-032.png" width="280" alt="Acceso de la 0.32 con los botones de WhatsApp y privacidad debajo del formulario">
+
 Si tienes dos pases seguidos, conecta el teléfono durante el primero y verifica que aparezca el permiso descargado del siguiente. Si reinicias el equipo, valida la sesión otra vez.
 
 ## Crear la cuenta
