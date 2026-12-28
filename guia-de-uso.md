@@ -8,7 +8,7 @@ Descarga la actualización desde [Mi cuenta](https://eventos.tydgroup.com.co/). 
 
 Las nuevas opciones dependen de su habilitación en el panel. Si aún no ves la solicitud de un pase, consulta al equipo del piloto.
 
-Elige la fecha y la hora de inicio en Colombia al solicitar el pase. Puedes cambiar la fecha una vez si faltan más de 24 horas para ambos horarios. Cuando TYD apruebe la solicitud, valida la sesión del teléfono durante las 24 horas previas. Si lo reinicias, vuelve a validar con internet. Prepara el montaje en Android y graba sin marca durante las 24 horas del pase.
+Cuando solicites el pase, elige la fecha y la hora de inicio en la zona horaria de tu dispositivo. Si viajas, revisa el horario local al llegar. El pase conserva las 24 horas de duración. Puedes cambiar la fecha una vez si faltan más de 24 horas para ambos horarios. Cuando TYD apruebe la solicitud, valida la sesión del teléfono durante las 24 horas previas. Si lo reinicias, vuelve a validar con internet. Prepara el montaje en Android y graba sin marca durante las 24 horas del pase.
 
 En Premium puedes vincular cinco teléfonos. Cada uno conserva sus propios videos. Para entregar una toma, abre **Galería**, revisa el video y pulsa **Compartir**. Conserva una copia antes de borrar archivos o cambiar de equipo. La preparación web del evento solo transfiere la configuración, el marco y la música.
 

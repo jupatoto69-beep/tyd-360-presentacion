@@ -1,8 +1,8 @@
 # Novedades del piloto
 
-## 0.32 · En pruebas
+## 0.32.1 · En pruebas
 
-Los pases consecutivos avisan cuándo validar el siguiente permiso. El horario se muestra en hora de Colombia. En Rendimiento puedes comparar los tiempos de la última exportación, la más lenta y el promedio. En Mi cuenta se puede abrir soporte por WhatsApp sin adjuntar datos automáticamente.
+Los pases consecutivos avisan cuándo validar el siguiente permiso. Los horarios se muestran en la hora local de tu teléfono. Si cambias de zona horaria, el pase conserva su inicio y sus 24 horas de duración. En Rendimiento puedes comparar los tiempos de la última exportación, la más lenta y el promedio. En Mi cuenta se puede abrir soporte por WhatsApp sin adjuntar datos automáticamente.
 
 ## 0.31 · Opcional desde el 28 de diciembre de 2026
 
