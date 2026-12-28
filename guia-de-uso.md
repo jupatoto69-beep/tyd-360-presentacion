@@ -8,6 +8,8 @@ Descarga la actualización desde [Mi cuenta](https://eventos.tydgroup.com.co/). 
 
 Abre el [comparador de planes](https://eventos.tydgroup.com.co/planes.html) y elige cuántos teléfonos usarás. Para solicitar un plan, entra con tu cuenta de operador y pulsa **Solicitar o renovar un plan**. Revisa la vigencia y el valor en USD antes de enviar. TYD revisa la solicitud manualmente. Enviarla no genera cargos.
 
+Si ves **Pendiente de revisión**, conservas tu plan actual. Puedes retirar la solicitud si elegiste el plan equivocado. Cuando veas **Aprobada**, conecta el teléfono a internet y pulsa **Mi cuenta → Validar sesión**. Si aún aparece Demo, comprueba que usas el mismo usuario en la web y en Android antes de contactar a soporte. No hace falta reinstalar la app ni enviar otra solicitud.
+
 Cuando solicites el pase, elige la fecha y la hora de inicio en la zona horaria de tu dispositivo. Si viajas, revisa el horario local al llegar. El pase conserva las 24 horas de duración. Puedes cambiar la fecha una vez si faltan más de 24 horas para ambos horarios. Cuando TYD apruebe la solicitud, valida la sesión del teléfono durante las 24 horas previas. Si lo reinicias, vuelve a validar con internet. Prepara el montaje en Android y graba sin marca durante las 24 horas del pase.
 
 En Premium puedes vincular cinco teléfonos. Cada uno conserva sus propios videos. Para entregar una toma, abre **Galería**, revisa el video y pulsa **Compartir**. Conserva una copia antes de borrar archivos o cambiar de equipo. La preparación web del evento solo transfiere la configuración, el marco y la música.

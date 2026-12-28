@@ -4,6 +4,8 @@
 
 Desde Comparar planes puedes volver a verificar tu plan con internet. Mi cuenta muestra la última validación. La verificación del teléfono no añade días ni genera cargos.
 
+En la prueba del panel, cada solicitud nueva tiene un número para consultar su estado con soporte. Cuando TYD la apruebe, pulsa **Mi cuenta → Comparar planes → Verificar mi plan** con la misma cuenta.
+
 [Ver la pantalla de verificación de plan](capturas/verificar-plan-033.png)
 
 ## 0.32.1 · Opcional desde el 28 de diciembre de 2026
