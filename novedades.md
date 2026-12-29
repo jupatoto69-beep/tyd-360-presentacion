@@ -1,6 +1,12 @@
 # Novedades del piloto
 
-## 0.35 · En pruebas
+## 0.36 · En pruebas
+
+En **Mi cuenta → Comprobar horario** puedes elegir cuándo empieza el evento y cuánto durará. La app te avisa si debes volver a validar la sesión, si el plan vence antes de terminar o si necesitas descargar un pase. Puedes hacer esta consulta sin señal.
+
+[Ver una jornada de siete horas en modo avión](capturas/horario-036.png)
+
+## 0.35.0 · Opcional desde el 29 de diciembre de 2026
 
 **Mi cuenta** muestra la última solicitud que recibió el teléfono, con la fecha, el estado y el código de soporte. Si estás sin internet, verás la información de la última validación. Cuando vuelvas a tener señal, pulsa **Actualizar estado** en la solicitud pendiente. El plan que aparece arriba indica el acceso que ya tienes.
 

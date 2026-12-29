@@ -1,6 +1,6 @@
 # Guía de uso de TYD 360
 
-## Actualización opcional 0.34.0
+## Actualización opcional 0.35.0
 
 Descarga la actualización desde [Mi cuenta](https://eventos.tydgroup.com.co/). Conserva la instalación actual y espera a terminar el evento. La actualización mantiene el plan de la cuenta.
 
@@ -10,11 +10,19 @@ Abre el [comparador de planes](https://eventos.tydgroup.com.co/planes.html) y el
 
 Si ves **Pendiente de revisión**, conservas tu plan actual. Puedes retirar la solicitud si elegiste el plan equivocado. Cuando veas **Aprobada**, conecta el teléfono a internet y pulsa **Mi cuenta → Validar sesión**. Si aún aparece Demo, comprueba que usas el mismo usuario en la web y en Android antes de contactar a soporte. No hace falta reinstalar la app ni enviar otra solicitud.
 
-En la **0.35 en pruebas** también puedes consultar el [estado de tu solicitud en el teléfono](capturas/solicitud-035.png). Si vienes de la 0.34, valida una vez con internet. Cuando la solicitud esté pendiente, pulsa **Actualizar estado** para consultar los cambios. Si ya pagaste y necesitas ayuda, indica el código que empieza por TYD. Nunca envíes contraseñas ni datos de tarjeta.
+Desde la **0.35** también puedes consultar el [estado de tu solicitud en el teléfono](capturas/solicitud-035.png). Si vienes de una versión anterior, valida una vez con internet. Cuando la solicitud esté pendiente, pulsa **Actualizar estado** para consultar los cambios. Si ya pagaste y necesitas ayuda, indica el código que empieza por TYD. Nunca envíes contraseñas ni datos de tarjeta.
 
 Cuando solicites el pase, elige la fecha y la hora de inicio en la zona horaria de tu dispositivo. Si viajas, revisa el horario local al llegar. El pase conserva las 24 horas de duración. Puedes cambiar la fecha una vez si faltan más de 24 horas para ambos horarios. Cuando TYD apruebe la solicitud, valida la sesión del teléfono durante las 24 horas previas. Si lo reinicias, vuelve a validar con internet. Prepara el montaje en Android y graba sin marca durante las 24 horas del pase.
 
 En Premium puedes vincular cinco teléfonos. Cada uno conserva sus propios videos. Para entregar una toma, abre **Galería**, revisa el video y pulsa **Compartir**. Conserva una copia antes de borrar archivos o cambiar de equipo. La preparación web del evento solo transfiere la configuración, el marco y la música.
+
+## Comprobar el horario sin conexión · 0.36 en pruebas
+
+1. En cada teléfono entra en **Mi cuenta → Comprobar horario**. Elige **Ahora** o **Elegir fecha y hora**. Si tienes un pase futuro, también puedes usar su hora de inicio.
+2. Ajusta la duración entre 1 y 24 horas con los botones **−** y **+**. Incluye el montaje y deja margen para las últimas tomas. Si vas de las 6 de la tarde a la 1 de la mañana, selecciona 7 horas y comprueba que el final cae al día siguiente.
+3. Lee el resultado. Si falta descargar el pase, vuelve a validar con internet a partir de la hora indicada. Si vence el plan, comprueba la renovación. Validar la sesión por sí solo no amplía la vigencia.
+
+La consulta usa los datos guardados en ese teléfono. No cambia la fecha del evento ni reserva exportaciones. En Demo revisa también el saldo. Antes de salir, haz una toma de prueba con el marco y la música que vas a usar.
 
 ## Soporte y privacidad
 
