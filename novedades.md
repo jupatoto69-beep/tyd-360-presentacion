@@ -6,6 +6,8 @@ Durante los últimos tres días de tu plan, **Mi cuenta** y **Comparar planes** 
 
 Si solo necesitas actualizar el permiso para trabajar sin conexión, pulsa **Validar sesión** con internet. La web del piloto sigue recibiendo solicitudes para revisión de TYD. Las pruebas de pago se hacen con cuentas ficticias.
 
+[Ver dónde consultar la solicitud y verificar el plan en la 0.34](capturas/verificar-plan-034.png)
+
 ## 0.33 · En pruebas
 
 Desde Comparar planes puedes volver a verificar tu plan con internet. Mi cuenta muestra la última validación. La verificación del teléfono no añade días ni genera cargos.
