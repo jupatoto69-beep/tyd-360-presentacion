@@ -1,6 +1,12 @@
 # Novedades del piloto
 
-## 0.34 · En pruebas
+## 0.35 · En pruebas
+
+**Mi cuenta** muestra la última solicitud que recibió el teléfono, con la fecha, el estado y el código de soporte. Si estás sin internet, verás la información de la última validación. Cuando vuelvas a tener señal, pulsa **Actualizar estado** en la solicitud pendiente. El plan que aparece arriba indica el acceso que ya tienes.
+
+[Ver la solicitud de Pro en una cuenta Demo de prueba](capturas/solicitud-035.png)
+
+## 0.34.0 · Opcional desde el 29 de diciembre de 2026
 
 Durante los últimos tres días de tu plan, **Mi cuenta** y **Comparar planes** te avisan del vencimiento. Al verificar la cuenta después de renovar, verás **Renovación confirmada** si se amplió la vigencia del mismo plan.
 
@@ -8,7 +14,7 @@ Si solo necesitas actualizar el permiso para trabajar sin conexión, pulsa **Val
 
 [Ver dónde consultar la solicitud y verificar el plan en la 0.34](capturas/verificar-plan-034.png)
 
-## 0.33 · En pruebas
+## 0.33 · Cambios incluidos en la 0.34.0
 
 Desde Comparar planes puedes volver a verificar tu plan con internet. Mi cuenta muestra la última validación. La verificación del teléfono no añade días ni genera cargos.
 

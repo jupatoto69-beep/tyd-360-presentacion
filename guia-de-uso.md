@@ -1,6 +1,6 @@
 # Guía de uso de TYD 360
 
-## Actualización opcional 0.32.1
+## Actualización opcional 0.34.0
 
 Descarga la actualización desde [Mi cuenta](https://eventos.tydgroup.com.co/). Conserva la instalación actual y espera a terminar el evento. La actualización mantiene el plan de la cuenta.
 
@@ -9,6 +9,8 @@ Descarga la actualización desde [Mi cuenta](https://eventos.tydgroup.com.co/). 
 Abre el [comparador de planes](https://eventos.tydgroup.com.co/planes.html) y elige cuántos teléfonos usarás. Para solicitar un plan, entra con tu cuenta de operador y pulsa **Solicitar o renovar un plan**. Revisa la vigencia y el valor en USD antes de enviar. TYD revisa la solicitud manualmente. Enviarla no genera cargos.
 
 Si ves **Pendiente de revisión**, conservas tu plan actual. Puedes retirar la solicitud si elegiste el plan equivocado. Cuando veas **Aprobada**, conecta el teléfono a internet y pulsa **Mi cuenta → Validar sesión**. Si aún aparece Demo, comprueba que usas el mismo usuario en la web y en Android antes de contactar a soporte. No hace falta reinstalar la app ni enviar otra solicitud.
+
+En la **0.35 en pruebas** también puedes consultar el [estado de tu solicitud en el teléfono](capturas/solicitud-035.png). Si vienes de la 0.34, valida una vez con internet. Cuando la solicitud esté pendiente, pulsa **Actualizar estado** para consultar los cambios. Si ya pagaste y necesitas ayuda, indica el código que empieza por TYD. Nunca envíes contraseñas ni datos de tarjeta.
 
 Cuando solicites el pase, elige la fecha y la hora de inicio en la zona horaria de tu dispositivo. Si viajas, revisa el horario local al llegar. El pase conserva las 24 horas de duración. Puedes cambiar la fecha una vez si faltan más de 24 horas para ambos horarios. Cuando TYD apruebe la solicitud, valida la sesión del teléfono durante las 24 horas previas. Si lo reinicias, vuelve a validar con internet. Prepara el montaje en Android y graba sin marca durante las 24 horas del pase.
 
@@ -44,7 +46,7 @@ Pro habilita un teléfono, la preparación del evento en la web y la exportació
 
 Si TYD te confirmó una activación, abre **Mi cuenta → Validar sesión** con internet y comprueba que aparezca el plan antes del evento.
 
-En la **0.34 en pruebas**, revisa cuál de los dos avisos aparece antes de salir hacia la cabina.
+Desde la **0.34**, revisa cuál de los dos avisos aparece antes de salir hacia la cabina.
 
 - **Tu permiso sin conexión está por vencer.** Conecta el teléfono y valida la sesión para descargar el permiso actualizado.
 - **Tu plan está por vencer.** El aviso aparece cuando faltan tres días o menos. Si ya renovaste, abre **Mi cuenta → Comparar planes → Verificar mi plan**. Comprueba la nueva vigencia antes de volver a trabajar sin internet.
