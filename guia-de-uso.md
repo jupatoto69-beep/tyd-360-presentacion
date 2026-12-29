@@ -44,6 +44,11 @@ Pro habilita un teléfono, la preparación del evento en la web y la exportació
 
 Si TYD te confirmó una activación, abre **Mi cuenta → Validar sesión** con internet y comprueba que aparezca el plan antes del evento.
 
+En la **0.34 en pruebas**, revisa cuál de los dos avisos aparece antes de salir hacia la cabina.
+
+- **Tu permiso sin conexión está por vencer.** Conecta el teléfono y valida la sesión para descargar el permiso actualizado.
+- **Tu plan está por vencer.** El aviso aparece cuando faltan tres días o menos. Si ya renovaste, abre **Mi cuenta → Comparar planes → Verificar mi plan**. Comprueba la nueva vigencia antes de volver a trabajar sin internet.
+
 Antes de cambiar de teléfono, conéctate a internet y entra en **Mi cuenta → Validar sesión**. Comprueba en la web que el número de exportaciones usadas coincida. Si todavía aparecen menos, conserva la instalación y vuelve a validar. La sincronización del saldo no transfiere tus videos. Guarda una copia de los que quieras conservar.
 
 ## Revisar antes de grabar · Incluido en la 0.31

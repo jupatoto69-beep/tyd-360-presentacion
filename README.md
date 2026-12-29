@@ -10,6 +10,8 @@ TYD 360 es el panel web y la aplicación Android de TYD Studios para operar una 
 
 TYD revisa cada solicitud. Enviarla no genera un cobro. Cuando recibas la confirmación, abre **Mi cuenta → Validar sesión** en tu teléfono con internet.
 
+La [0.34 en pruebas](novedades.md) distingue el vencimiento del plan del aviso para volver a conectar el teléfono.
+
 ## Prueba la cabina
 
 [Regístrate](https://eventos.tydgroup.com.co/?registro=1), confirma tu correo e inicia sesión en Android. La Demo permite guardar **10 videos con marca de agua en un teléfono**. Para probarla, elige **Evento improvisado** y usa un marco y una canción del celular.

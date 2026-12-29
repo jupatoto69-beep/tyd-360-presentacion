@@ -1,5 +1,11 @@
 # Novedades del piloto
 
+## 0.34 · En pruebas
+
+Durante los últimos tres días de tu plan, **Mi cuenta** y **Comparar planes** te avisan del vencimiento. Al verificar la cuenta después de renovar, verás **Renovación confirmada** si se amplió la vigencia del mismo plan.
+
+Si solo necesitas actualizar el permiso para trabajar sin conexión, pulsa **Validar sesión** con internet. La web del piloto sigue recibiendo solicitudes para revisión de TYD. Las pruebas de pago se hacen con cuentas ficticias.
+
 ## 0.33 · En pruebas
 
 Desde Comparar planes puedes volver a verificar tu plan con internet. Mi cuenta muestra la última validación. La verificación del teléfono no añade días ni genera cargos.
