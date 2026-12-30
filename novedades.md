@@ -1,6 +1,12 @@
 # Novedades del piloto
 
-## 0.36 · En pruebas
+## 0.37 · En pruebas
+
+**Revisar antes de grabar** muestra la batería, avisa si está activo el ahorro de energía e indica si puedes grabar mientras se exporta el video anterior. Si conectaste el cargador o dejaste enfriar el teléfono, pulsa **Repetir** para volver a comprobarlo.
+
+[Ver la revisión del evento en Android](capturas/revision-037.png)
+
+## 0.36.0 · Opcional desde el 29 de diciembre de 2026
 
 En **Mi cuenta → Comprobar horario** puedes elegir cuándo empieza el evento y cuánto durará. La app te avisa si debes volver a validar la sesión, si el plan vence antes de terminar o si necesitas descargar un pase. Puedes hacer esta consulta sin señal.
 

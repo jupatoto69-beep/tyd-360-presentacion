@@ -1,6 +1,6 @@
 # Guía de uso de TYD 360
 
-## Actualización opcional 0.35.0
+## Actualización opcional 0.36.0
 
 Descarga la actualización desde [Mi cuenta](https://eventos.tydgroup.com.co/). Conserva la instalación actual y espera a terminar el evento. La actualización mantiene el plan de la cuenta.
 
@@ -16,7 +16,7 @@ Cuando solicites el pase, elige la fecha y la hora de inicio en la zona horaria 
 
 En Premium puedes vincular cinco teléfonos. Cada uno conserva sus propios videos. Para entregar una toma, abre **Galería**, revisa el video y pulsa **Compartir**. Conserva una copia antes de borrar archivos o cambiar de equipo. La preparación web del evento solo transfiere la configuración, el marco y la música.
 
-## Comprobar el horario sin conexión · 0.36 en pruebas
+## Comprobar el horario sin conexión · Desde la 0.36
 
 1. En cada teléfono entra en **Mi cuenta → Comprobar horario**. Elige **Ahora** o **Elegir fecha y hora**. Si tienes un pase futuro, también puedes usar su hora de inicio.
 2. Ajusta la duración entre 1 y 24 horas con los botones **−** y **+**. Incluye el montaje y deja margen para las últimas tomas. Si vas de las 6 de la tarde a la 1 de la mañana, selecciona 7 horas y comprueba que el final cae al día siguiente.
@@ -61,7 +61,7 @@ Desde la **0.34**, revisa cuál de los dos avisos aparece antes de salir hacia l
 
 Antes de cambiar de teléfono, conéctate a internet y entra en **Mi cuenta → Validar sesión**. Comprueba en la web que el número de exportaciones usadas coincida. Si todavía aparecen menos, conserva la instalación y vuelve a validar. La sincronización del saldo no transfiere tus videos. Guarda una copia de los que quieras conservar.
 
-## Revisar antes de grabar · Incluido en la 0.31
+## Revisar antes de grabar
 
 Al configurar una toma o abrir un evento preparado, pulsa **Revisar antes de grabar** debajo de **Ir a grabar**. Puedes hacerlo sin gastar exportaciones de la Demo. Los avisos aparecen primero.
 
@@ -70,6 +70,18 @@ Al configurar una toma o abrir un evento preparado, pulsa **Revisar antes de gra
 - Comprueba la fecha de acceso sin conexión, el espacio libre, los pendientes y la temperatura. Si el permiso de cámara está pendiente, concédelo al grabar.
 
 Cierra la revisión y repítela después de cualquier cambio. El resultado refleja ese momento. Antes del evento haz una toma corta y revisa el video con sonido en la galería.
+
+### Batería y exportación · 0.37 en pruebas
+
+Con un 20 % de batería o menos, la app te recomienda cargar el teléfono. Si aparece el aviso de ahorro de energía, prueba una toma con el montaje que usarás en el evento. La revisión no cambia los ajustes del teléfono.
+
+| Estado | Qué hacer |
+| --- | --- |
+| Exportación simultánea | Puedes preparar la siguiente toma mientras se procesa el video anterior. |
+| Exportación entre tomas | Espera a que termine el video. La pantalla indica si se debe al plan, al ajuste de rendimiento, al calor o a un fallo anterior. |
+| Exportación en pausa | Deja enfriar el teléfono. Pulsa **Repetir** para consultar el estado de nuevo. |
+
+**Repetir** comprueba de nuevo los archivos y el teléfono. Puedes usarlo incluso en Demo sin gastar videos.
 
 ## Elegir un marco en la 0.29
 
