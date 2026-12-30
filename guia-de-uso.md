@@ -1,6 +1,6 @@
 # Guía de uso de TYD 360
 
-## Actualización opcional 0.37.0
+## Actualización opcional 0.38.0
 
 Descarga la actualización desde [Mi cuenta](https://eventos.tydgroup.com.co/). Conserva la instalación actual y espera a terminar el evento. La actualización mantiene el plan de la cuenta.
 
@@ -39,6 +39,14 @@ Si tienes dos pases seguidos, conecta el teléfono durante el primero y verifica
 1. Abre el [panel de eventos](https://eventos.tydgroup.com.co/) y pulsa **Crear cuenta**.
 2. Escribe tu correo y pide el código. Si tarda en llegar, revisa **Correo no deseado**. Completa el formulario con el código, tu nombre, un usuario y una contraseña de al menos 15 caracteres.
 3. En **Mi cuenta**, descarga el APK en el teléfono. Abre TYD 360 e inicia sesión con el mismo usuario y contraseña. Si necesitas recuperar el acceso, pulsa [Olvidé mi contraseña](https://eventos.tydgroup.com.co/?recuperar=1).
+
+## Guía rápida · 0.39 en pruebas
+
+1. Entra en **Tu primer evento** y toca **Configuración rápida**. Si ya viste la guía, la encontrarás en el menú como **Guía rápida**.
+2. Elige 5, 7 o 9 segundos y prueba los tres montajes. Si grabas 7 segundos, el video durará unos 7 en Giro normal, 14 en Boomerang y 9 en Rampa 360. Los clips de entrada y salida suman tiempo.
+3. Toca **Aplicar y personalizar** para seguir con tu marco y música. Si prefieres dejar la configuración como estaba, toca **Salir sin aplicar**.
+
+Puedes recorrer la guía sin gastar videos de la Demo. Si tu plan incluye eventos web y ya tienes uno preparado, usa **Ya preparé mi evento en la web**.
 
 ## Primera grabación
 
@@ -120,7 +128,7 @@ Si la app se cierra mientras guarda un video, ábrela con la misma cuenta y revi
 
 Si el cierre ocurrió mientras la cámara aún grababa, el archivo puede estar incompleto. **Descartar toma** elimina el original pendiente. Úsalo solo si ya comprobaste que puedes prescindir de él.
 
-### Recuperar una toma · 0.38 en pruebas
+### Recuperar una toma · Desde la 0.38
 
 Abre **Galería → Pendientes** con la misma cuenta en el mismo teléfono. Toca la toma por su fecha y hora y lee el aviso.
 

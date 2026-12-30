@@ -1,6 +1,12 @@
 # Novedades del piloto
 
-## 0.38 · En pruebas
+## 0.39 · En pruebas
+
+**Tu primer evento** explica cómo preparar una toma y compartir el resultado. En **Configuración rápida** puedes comparar cuánto durará el video con cada montaje. La duración y el estilo cambian solo cuando pulsas **Aplicar y personalizar**. Los eventos que descargaste de la web conservan sus ajustes.
+
+[Ver la guía](capturas/guia-039.png) · [Ver la configuración rápida](capturas/rapida-039.png)
+
+## 0.38.0 · Opcional desde el 29 de diciembre de 2026
 
 En **Galería → Pendientes** puedes ver por qué se detuvo una exportación. Si el archivo de cámara sigue disponible pero se perdieron los ajustes, la toma aparece como **Sin ajustes**. Puedes intentar guardarla en Giro normal sin marco, música ni clips de entrada o salida. En Demo se mantiene la marca de agua y se aplica el límite de videos.
 

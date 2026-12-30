@@ -4,13 +4,13 @@ TYD 360 es el panel web y la aplicación Android de TYD Studios para operar una 
 
 [Abre el panel de eventos](https://eventos.tydgroup.com.co/) · [Consulta la guía de uso](guia-de-uso.md) · [Novedades del piloto](novedades.md)
 
-**0.37.0 disponible como actualización opcional.** Descarga el APK desde [Mi cuenta](https://eventos.tydgroup.com.co/) e instálalo sobre la versión actual al terminar el evento. Si ya tienes la 0.29 o posterior, puedes seguir grabando sin actualizar.
+**0.38.0 disponible como actualización opcional.** Descarga el APK desde [Mi cuenta](https://eventos.tydgroup.com.co/) e instálalo sobre la versión actual al terminar el evento. Si ya tienes la 0.29 o posterior, puedes seguir grabando sin actualizar.
 
 [Compara los planes y los cupos](https://eventos.tydgroup.com.co/planes.html) · [Abre la ayuda en cabina](https://eventos.tydgroup.com.co/ayuda.html)
 
 TYD revisa cada solicitud. Enviarla no genera un cobro. Cuando recibas la confirmación, abre **Mi cuenta → Validar sesión** en tu teléfono con internet.
 
-Antes de salir, abre **Mi cuenta → Comprobar horario**. En la [0.37](novedades.md), **Revisar antes de grabar** también te muestra la batería y el modo de exportación. Estamos probando nuevas opciones para recuperar tomas en la 0.38.
+Antes de salir, abre **Mi cuenta → Comprobar horario**. En **Revisar antes de grabar** puedes consultar la batería y el modo de exportación. Si se interrumpe una exportación, abre **Galería → Pendientes** para [recuperar la toma](capturas/rescate-038.png).
 
 ## Prueba la cabina
 
