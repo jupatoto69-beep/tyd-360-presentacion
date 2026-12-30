@@ -1,6 +1,12 @@
 # Novedades del piloto
 
-## 0.37 · En pruebas
+## 0.38 · En pruebas
+
+En **Galería → Pendientes** puedes ver por qué se detuvo una exportación. Si el archivo de cámara sigue disponible pero se perdieron los ajustes, la toma aparece como **Sin ajustes**. Puedes intentar guardarla en Giro normal sin marco, música ni clips de entrada o salida. En Demo se mantiene la marca de agua y se aplica el límite de videos.
+
+[Ver cómo recuperar una toma sin ajustes](capturas/rescate-038.png)
+
+## 0.37.0 · Opcional desde el 29 de diciembre de 2026
 
 **Revisar antes de grabar** muestra la batería, avisa si está activo el ahorro de energía e indica si puedes grabar mientras se exporta el video anterior. Si conectaste el cargador o dejaste enfriar el teléfono, pulsa **Repetir** para volver a comprobarlo.
 

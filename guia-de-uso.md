@@ -1,6 +1,6 @@
 # Guía de uso de TYD 360
 
-## Actualización opcional 0.36.0
+## Actualización opcional 0.37.0
 
 Descarga la actualización desde [Mi cuenta](https://eventos.tydgroup.com.co/). Conserva la instalación actual y espera a terminar el evento. La actualización mantiene el plan de la cuenta.
 
@@ -71,7 +71,7 @@ Al configurar una toma o abrir un evento preparado, pulsa **Revisar antes de gra
 
 Cierra la revisión y repítela después de cualquier cambio. El resultado refleja ese momento. Antes del evento haz una toma corta y revisa el video con sonido en la galería.
 
-### Batería y exportación · 0.37 en pruebas
+### Batería y exportación · Desde la 0.37
 
 Con un 20 % de batería o menos, la app te recomienda cargar el teléfono. Si aparece el aviso de ahorro de energía, prueba una toma con el montaje que usarás en el evento. La revisión no cambia los ajustes del teléfono.
 
@@ -119,6 +119,21 @@ Si tu plan y tu teléfono permiten procesar una toma mientras grabas la siguient
 Si la app se cierra mientras guarda un video, ábrela con la misma cuenta y revisa **Galería → Pendientes**. Espera si la toma sigue en cola. Si aparece **Reintentar**, comprueba primero que haya espacio libre y pulsa esa opción. Reproduce el video antes de entregarlo.
 
 Si el cierre ocurrió mientras la cámara aún grababa, el archivo puede estar incompleto. **Descartar toma** elimina el original pendiente. Úsalo solo si ya comprobaste que puedes prescindir de él.
+
+### Recuperar una toma · 0.38 en pruebas
+
+Abre **Galería → Pendientes** con la misma cuenta en el mismo teléfono. Toca la toma por su fecha y hora y lee el aviso.
+
+| Situación | Qué hacer |
+| --- | --- |
+| Falta espacio | Libera espacio sin borrar los datos de TYD. Luego pulsa **Reintentar con mis ajustes**. |
+| Falló la exportación con marco o música | Si quieres conservar la edición, prueba primero **Reintentar con mis ajustes**. |
+| La toma aparece **Sin ajustes** | Pulsa **Guardar en Giro normal** para intentar recuperar el movimiento de cámara. |
+| Falló el giro normal | Conserva la toma pendiente y consulta el informe de soporte. Si aún hay ajustes disponibles, puedes volver a intentarlo con ellos. |
+
+**Guardar en Giro normal** termina esa toma sin Boomerang, rampa, marco, música ni clips de entrada o salida. Puede durar menos que el montaje previsto. Al guardarse en la galería, sale de Pendientes. Si usas Demo, se conserva la marca de agua y el video cuenta para el saldo. Revisa el resultado antes de compartirlo.
+
+### Informe de soporte
 
 Abre **Rendimiento → Informe de soporte** para consultar el tiempo de cada exportación. La espera en cola es adicional. Desde la 0.24 verás **Directa** cuando se conserva el video de la cámara, **GPU** cuando interviene el procesador gráfico y **Compatible** cuando el equipo usa el método anterior. La aplicación elige el método por toma.
 
