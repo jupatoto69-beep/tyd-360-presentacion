@@ -1,5 +1,7 @@
 # Novedades del piloto
 
+El plan de lanzamiento contempla las pruebas de pagos y renovaciones en la 0.40, la revisión de seguridad, licencias y privacidad en la 0.41 y una beta cerrada con operadores en la 0.42 antes de lanzar la 1.0. Las mejoras de galería que se describen a continuación ya están en pruebas.
+
 ## 0.41 · En pruebas
 
 Si bajaste por la galería para buscar una toma, toca **↑ Inicio** para volver a los videos más recientes del filtro elegido. La app deja de pedir las miniaturas que ya no necesitas al desplazarte.
