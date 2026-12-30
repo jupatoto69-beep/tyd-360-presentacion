@@ -1,6 +1,12 @@
 # Novedades del piloto
 
-## 0.39 · En pruebas
+## 0.40 · En pruebas
+
+En **Galería** puedes buscar por fecha o ver los videos de la última hora, incluso después de medianoche. Cada miniatura muestra el día y la hora de guardado. Al volver de la vista previa, la galería conserva el filtro y vuelve a la toma si sigue en la lista.
+
+[Ver los videos de la última hora](capturas/galeria-040.png)
+
+## 0.39.0 · Opcional desde el 29 de diciembre de 2026
 
 **Tu primer evento** explica cómo preparar una toma y compartir el resultado. En **Configuración rápida** puedes comparar cuánto durará el video con cada montaje. La duración y el estilo cambian solo cuando pulsas **Aplicar y personalizar**. Los eventos que descargaste de la web conservan sus ajustes.
 

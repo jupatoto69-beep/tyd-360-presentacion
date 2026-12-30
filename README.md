@@ -4,7 +4,9 @@ TYD 360 es el panel web y la aplicación Android de TYD Studios para operar una 
 
 [Abre el panel de eventos](https://eventos.tydgroup.com.co/) · [Consulta la guía de uso](guia-de-uso.md) · [Novedades del piloto](novedades.md)
 
-**0.38.0 disponible como actualización opcional.** Descarga el APK desde [Mi cuenta](https://eventos.tydgroup.com.co/) e instálalo sobre la versión actual al terminar el evento. Si ya tienes la 0.29 o posterior, puedes seguir grabando sin actualizar.
+**0.39.0 disponible como actualización opcional.** Descarga el APK desde [Mi cuenta](https://eventos.tydgroup.com.co/) e instálalo sobre la versión actual al terminar el evento. Si ya tienes la 0.29 o posterior, puedes seguir grabando sin actualizar.
+
+¿Es tu primera vez en la cabina? Abre [Tu primer evento](capturas/guia-039.png) para preparar una toma. En [Configuración rápida](capturas/rapida-039.png) verás cuánto durará el video con cada montaje.
 
 [Compara los planes y los cupos](https://eventos.tydgroup.com.co/planes.html) · [Abre la ayuda en cabina](https://eventos.tydgroup.com.co/ayuda.html)
 

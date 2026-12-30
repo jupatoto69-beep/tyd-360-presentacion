@@ -1,6 +1,6 @@
 # Guía de uso de TYD 360
 
-## Actualización opcional 0.38.0
+## Actualización opcional 0.39.0
 
 Descarga la actualización desde [Mi cuenta](https://eventos.tydgroup.com.co/). Conserva la instalación actual y espera a terminar el evento. La actualización mantiene el plan de la cuenta.
 
@@ -40,7 +40,7 @@ Si tienes dos pases seguidos, conecta el teléfono durante el primero y verifica
 2. Escribe tu correo y pide el código. Si tarda en llegar, revisa **Correo no deseado**. Completa el formulario con el código, tu nombre, un usuario y una contraseña de al menos 15 caracteres.
 3. En **Mi cuenta**, descarga el APK en el teléfono. Abre TYD 360 e inicia sesión con el mismo usuario y contraseña. Si necesitas recuperar el acceso, pulsa [Olvidé mi contraseña](https://eventos.tydgroup.com.co/?recuperar=1).
 
-## Guía rápida · 0.39 en pruebas
+## Guía rápida · Desde la 0.39
 
 1. Entra en **Tu primer evento** y toca **Configuración rápida**. Si ya viste la guía, la encontrarás en el menú como **Guía rápida**.
 2. Elige 5, 7 o 9 segundos y prueba los tres montajes. Si grabas 7 segundos, el video durará unos 7 en Giro normal, 14 en Boomerang y 9 en Rampa 360. Los clips de entrada y salida suman tiempo.
@@ -127,6 +127,14 @@ Si tu plan y tu teléfono permiten procesar una toma mientras grabas la siguient
 Si la app se cierra mientras guarda un video, ábrela con la misma cuenta y revisa **Galería → Pendientes**. Espera si la toma sigue en cola. Si aparece **Reintentar**, comprueba primero que haya espacio libre y pulsa esa opción. Reproduce el video antes de entregarlo.
 
 Si el cierre ocurrió mientras la cámara aún grababa, el archivo puede estar incompleto. **Descartar toma** elimina el original pendiente. Úsalo solo si ya comprobaste que puedes prescindir de él.
+
+### Encontrar un video en la galería · 0.40 en pruebas
+
+Si alguien vuelve a pedir su video, abre **Galería** y toca **Última hora**. A las 00:15 verás también las tomas guardadas desde las 23:15 del día anterior. Toca de nuevo el filtro para actualizar el intervalo.
+
+Para buscar un video de otro día, toca **Fecha**. Elige una de las fechas con videos guardados en este teléfono. El número junto a cada fecha indica cuántos hay. La hora corresponde al momento en que Android guardó el video y puede ser posterior a la grabación.
+
+Abre la miniatura, revisa el video y pulsa **Compartir**. Al volver a la galería se conserva el filtro. Para ver todos los videos de tu cuenta en este teléfono, toca **Todos**. Los filtros dejan visibles las tomas pendientes.
 
 ### Recuperar una toma · Desde la 0.38
 
