@@ -136,6 +136,12 @@ Para buscar un video de otro día, toca **Fecha**. Elige una de las fechas con v
 
 Abre la miniatura, revisa el video y pulsa **Compartir**. Al volver a la galería se conserva el filtro. Para ver todos los videos de tu cuenta en este teléfono, toca **Todos**. Los filtros dejan visibles las tomas pendientes.
 
+### Volver al inicio de la galería · 0.41 en pruebas
+
+Al bajar por la lista aparece **↑ Inicio** junto al recuento de videos. Tócalo para volver al principio sin cambiar de fecha. Si estás viendo tomas de ayer y quieres entregar la que acabas de grabar, toca **Todos**.
+
+Cuando se guarda otra toma mientras buscas un video antiguo, la app intenta mantener a la vista la zona que estabas revisando. Si ese video ya no está en los resultados, la galería vuelve al principio.
+
 ### Recuperar una toma · Desde la 0.38
 
 Abre **Galería → Pendientes** con la misma cuenta en el mismo teléfono. Toca la toma por su fecha y hora y lee el aviso.

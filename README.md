@@ -8,6 +8,8 @@ TYD 360 es el panel web y la aplicación Android de TYD Studios para operar una 
 
 ¿Es tu primera vez en la cabina? Abre [Tu primer evento](capturas/guia-039.png) para preparar una toma. En [Configuración rápida](capturas/rapida-039.png) verás cuánto durará el video con cada montaje.
 
+En la [0.41 en pruebas](novedades.md) puedes volver al principio de una galería larga con **↑ Inicio** sin perder la fecha elegida.
+
 [Compara los planes y los cupos](https://eventos.tydgroup.com.co/planes.html) · [Abre la ayuda en cabina](https://eventos.tydgroup.com.co/ayuda.html)
 
 TYD revisa cada solicitud. Enviarla no genera un cobro. Cuando recibas la confirmación, abre **Mi cuenta → Validar sesión** en tu teléfono con internet.

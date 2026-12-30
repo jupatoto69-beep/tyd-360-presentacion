@@ -1,5 +1,9 @@
 # Novedades del piloto
 
+## 0.41 · En pruebas
+
+Si bajaste por la galería para buscar una toma, toca **↑ Inicio** para volver a los videos más recientes del filtro elegido. La app deja de pedir las miniaturas que ya no necesitas al desplazarte.
+
 ## 0.40 · En pruebas
 
 En **Galería** puedes buscar por fecha o ver los videos de la última hora, incluso después de medianoche. Cada miniatura muestra el día y la hora de guardado. Al volver de la vista previa, la galería conserva el filtro y vuelve a la toma si sigue en la lista.
