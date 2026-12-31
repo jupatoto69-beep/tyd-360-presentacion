@@ -1,6 +1,10 @@
 # Novedades del piloto
 
-La 0.41.2 reúne los cambios de temperatura, acceso y galería desde la 0.39. Los pagos en línea siguen en pruebas. Las solicitudes de licencia se revisan manualmente.
+Los pagos en línea siguen en pruebas. Las solicitudes de licencia se revisan manualmente.
+
+## 0.41.4 · Opcional desde el 31 de diciembre de 2026
+
+Al abrir **Revisión del evento** en el POCO X6 Pro, el estado de temperatura se actualiza sin pulsar **Repetir**. Puedes ver el avance de las tres lecturas, cuándo faltan datos y cuándo puedes grabar una toma a la vez.
 
 ## 0.41.3 · Opcional desde el 31 de diciembre de 2026
 
