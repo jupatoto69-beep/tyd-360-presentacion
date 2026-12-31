@@ -2,6 +2,12 @@
 
 Los pagos en línea siguen en pruebas. Las solicitudes de licencia se revisan manualmente.
 
+## 0.41.5 · Opcional desde el 31 de diciembre de 2026
+
+Después de una pausa por calor, TYD vuelve a comprobar la temperatura antes de permitir que grabes mientras exportas. Puedes seguir el estado en **Revisión del evento**. En el POCO X6 Pro con Android 16, la app también comprueba si los sensores detectan calor aunque el aviso de Android todavía indique un estado normal.
+
+Si ves **Exportación entre tomas**, consulta [qué significa cada modo](guia-de-uso.md).
+
 ## 0.41.4 · Opcional desde el 31 de diciembre de 2026
 
 Al abrir **Revisión del evento** en el POCO X6 Pro, el estado de temperatura se actualiza sin pulsar **Repetir**. Puedes ver el avance de las tres lecturas, cuándo faltan datos y cuándo puedes grabar una toma a la vez.

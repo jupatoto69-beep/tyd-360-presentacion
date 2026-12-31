@@ -1,14 +1,23 @@
 # Guía de uso de TYD 360
 
-## Actualización opcional 0.41.4
+## Actualización opcional 0.41.5
 
 Descarga la actualización desde [Mi cuenta](https://eventos.tydgroup.com.co/). Conserva la instalación actual y espera a terminar el evento. La actualización mantiene el plan de la cuenta.
+
+## ¿Puedo grabar mientras se exporta el video anterior?
+
+Abre **Revisión del evento** antes de recibir al primer grupo. Si ves **Exportación simultánea**, puedes iniciar la siguiente toma mientras se procesa la anterior. Los videos se exportan de uno en uno.
+
+Si ves **Exportación entre tomas**, lee el motivo debajo del aviso. En **Rendimiento**, el modo Básico espera a que termine cada video. Automático usa el resultado de la prueba del teléfono. La simultánea también depende del plan de la cuenta.
+
+Con la 0.41.5, cuando baja la temperatura, mantén TYD abierta. La app espera 30 segundos de lecturas estables y vuelve a comprobar el teléfono antes de recuperar la simultánea. Si el aviso de calor regresa, la espera empieza de nuevo. No hace falta cambiar de modo.
 
 ## Aviso de temperatura en el POCO X6 Pro
 
 En algunos POCO X6 Pro con Android 16, el aviso de calor puede seguir activo aunque el teléfono ya se haya enfriado. Si aparece **Comprobando sensores**, mantén abierta la cabina. En **Revisión del evento** verás cómo avanzan las tres lecturas automáticamente. En versiones anteriores toca **Repetir** para actualizar el resumen.
 
 - **Modo preventivo** permite grabar una toma y esperar a que termine de exportarse para hacer la siguiente. La prueba de rendimiento queda en pausa.
+- Si el aviso de Android continúa con el teléfono frío, espera a que termine el evento, comprueba que **Galería → Pendientes** esté vacía y reinicia el equipo. Vuelve a abrir la revisión con internet para validar la sesión si hace falta.
 - **Falta una lectura válida** indica que Android no ha entregado todos los datos necesarios. En **Pausa preventiva** la app espera a que haya margen suficiente. Vuelve a medir cada 12 segundos.
 - Si la comprobación aparece durante una exportación, la toma ya está guardada. Deja abierta la cabina para que reanude el trabajo cuando las lecturas lo permitan. Puedes revisar la cola en **Galería → Pendientes**.
 - Si sigue la pausa por calor o el teléfono se siente caliente, detén las tomas y deja que se enfríe. Si vuelve a pasar con el equipo frío, revisa **Rendimiento → Informe de soporte**.
