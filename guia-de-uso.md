@@ -12,6 +12,8 @@ Si ves **Exportación entre tomas**, lee el motivo debajo del aviso. En **Rendim
 
 Con la 0.41.5, cuando baja la temperatura, mantén TYD abierta. La app espera 30 segundos de lecturas estables y vuelve a comprobar el teléfono antes de recuperar la simultánea. Si el aviso de calor regresa, la espera empieza de nuevo. No hace falta cambiar de modo.
 
+Para comprobar tu equipo antes del evento, abre **Rendimiento → Repetir prueba** o **Probar este teléfono**. Pulsa **Iniciar prueba** y apunta la cámara a un objeto. TYD graba dos clips cortos, comprueba si puede exportar el primero mientras graba el segundo y descarta los clips. Al terminar aplica **Alto rendimiento** o **Básico**. Puedes revisar el ajuste en **Rendimiento → Modo**.
+
 ## Aviso de temperatura en el POCO X6 Pro
 
 En algunos POCO X6 Pro con Android 16, el aviso de calor puede seguir activo aunque el teléfono ya se haya enfriado. Si aparece **Comprobando sensores**, mantén abierta la cabina. En **Revisión del evento** verás cómo avanzan las tres lecturas automáticamente. En versiones anteriores toca **Repetir** para actualizar el resumen.
