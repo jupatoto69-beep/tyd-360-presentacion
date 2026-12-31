@@ -2,6 +2,10 @@
 
 La 0.41.2 reúne los cambios de temperatura, acceso y galería desde la 0.39. Los pagos en línea siguen en pruebas. Las solicitudes de licencia se revisan manualmente.
 
+## 0.41.3 · Opcional desde el 31 de diciembre de 2026
+
+En el POCO X6 Pro con Android 16, una pequeña variación de temperatura al abrir la cámara podía detener la exportación de una toma. El modo preventivo tolera mejor esos cambios. Si hace falta volver a comprobar los sensores, la app te avisa de que la toma ya está guardada.
+
 ## 0.41.2 · Opcional desde el 30 de diciembre de 2026
 
 ### Temperatura del POCO X6 Pro

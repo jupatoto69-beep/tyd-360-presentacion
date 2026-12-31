@@ -1,6 +1,6 @@
 # Guía de uso de TYD 360
 
-## Actualización opcional 0.41.2
+## Actualización opcional 0.41.3
 
 Descarga la actualización desde [Mi cuenta](https://eventos.tydgroup.com.co/). Conserva la instalación actual y espera a terminar el evento. La actualización mantiene el plan de la cuenta.
 
@@ -9,6 +9,7 @@ Descarga la actualización desde [Mi cuenta](https://eventos.tydgroup.com.co/). 
 Si aparece **Comprobando sensores**, deja abierta la cabina unos 30 segundos. En algunos POCO X6 Pro con Android 16, el aviso de calor puede seguir activo aunque el teléfono ya se haya enfriado.
 
 - **Modo preventivo** permite grabar una toma y esperar a que termine de exportarse para hacer la siguiente. La prueba de rendimiento queda en pausa.
+- Si aparece **Comprobando la temperatura** durante una exportación, la toma ya está guardada. Deja abierta la cabina para que reanude el trabajo cuando las lecturas lo permitan. Puedes revisar la cola en **Galería → Pendientes**.
 - Si sigue la pausa por calor o el teléfono se siente caliente, detén las tomas y deja que se enfríe. Si vuelve a pasar con el equipo frío, revisa **Rendimiento → Informe de soporte**.
 
 ## Cuenta y cambio de teléfono
