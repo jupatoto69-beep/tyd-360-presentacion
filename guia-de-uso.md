@@ -4,6 +4,21 @@
 
 Descarga la actualización desde [Mi cuenta](https://eventos.tydgroup.com.co/). Conserva la instalación actual y espera a terminar el evento. La actualización mantiene el plan de la cuenta.
 
+## Aviso de temperatura en el POCO X6 Pro · 0.41.2 en pruebas
+
+Si aparece **Comprobando sensores**, deja abierta la cabina unos 30 segundos. En algunos POCO X6 Pro con Android 16, el aviso de calor puede seguir activo aunque el teléfono ya se haya enfriado.
+
+- **Modo preventivo** permite grabar una toma y esperar a que termine de exportarse para hacer la siguiente. La prueba de rendimiento queda en pausa.
+- Si sigue la pausa por calor o el teléfono se siente caliente, detén las tomas y deja que se enfríe. Si vuelve a pasar con el equipo frío, revisa **Rendimiento → Informe de soporte**.
+
+## Cuenta y cambio de teléfono · 0.41.1 en pruebas
+
+Antes del evento, activa la fecha y hora automáticas y comprueba el acceso en **Mi cuenta → Validar sesión**. Si usas un pase Evento y reinicias el teléfono, vuelve a validar con internet.
+
+Si cambias de celular, termina las exportaciones pendientes y guarda los videos que quieras conservar. En el teléfono nuevo inicia sesión y descarga el evento si sigue disponible. Los MP4 guardados en la galería de Android siguen en el teléfono anterior aunque cierres sesión.
+
+La app protege las capturas de **Mi cuenta** y de los formularios de contraseña. Para pedir ayuda, revisa el informe de **Rendimiento** antes de compartirlo y evita incluir datos de los invitados.
+
 ## Pase Evento y entrega de videos
 
 Abre el [comparador de planes](https://eventos.tydgroup.com.co/planes.html) y elige cuántos teléfonos usarás. Para solicitar un plan, entra con tu cuenta de operador y pulsa **Solicitar o renovar un plan**. Revisa la vigencia y el valor en USD antes de enviar. TYD revisa la solicitud manualmente. Enviarla no genera cargos.

@@ -2,9 +2,21 @@
 
 El plan de lanzamiento contempla las pruebas de pagos y renovaciones en la 0.40, la revisión de seguridad, licencias y privacidad en la 0.41 y una beta cerrada con operadores en la 0.42 antes de lanzar la 1.0. Las mejoras de galería que se describen a continuación ya están en pruebas.
 
-## 0.41 · En pruebas
+## 0.41.2 · Temperatura del POCO X6 Pro en pruebas
+
+Si Android 16 mantiene el aviso de calor, TYD comprueba varias lecturas. Cuando indican que hay margen para trabajar, aparece **Modo preventivo**. Puedes grabar de a una toma y esperar a que termine la exportación. Consulta la [guía de uso](guia-de-uso.md) si la pausa continúa.
+
+## 0.41.1 · Seguridad y privacidad en pruebas
+
+Después de reiniciar, la app vuelve a comprobar el tiempo transcurrido para calcular cuánto te queda sin conexión. Si el teléfono pide validar, revisa la hora automática y entra en **Mi cuenta → Validar sesión** con internet antes del evento.
+
+Android puede mostrar en negro las capturas de **Mi cuenta** y del cambio de contraseña. Para pedir ayuda, comparte el informe desde **Rendimiento** después de revisarlo.
+
+## 0.41.0 · Galería en pruebas
 
 Si bajaste por la galería para buscar una toma, toca **↑ Inicio** para volver a los videos más recientes del filtro elegido. La app deja de pedir las miniaturas que ya no necesitas al desplazarte.
+
+[Ver el botón ↑ Inicio en una galería de prueba](capturas/galeria-041.png)
 
 ## 0.40 · En pruebas
 
