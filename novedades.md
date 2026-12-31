@@ -2,6 +2,12 @@
 
 Los pagos en línea siguen en pruebas. Las solicitudes de licencia se revisan manualmente.
 
+## 0.41.6 · Opcional desde el 31 de diciembre de 2026
+
+En **Rendimiento → Prueba de resistencia** puedes simular media hora o una hora de cabina con GIF y música. El informe muestra los videos completados, los tiempos de exportación, la fluidez y las pausas. Los clips se borran después de medirlos.
+
+La configuración del evento muestra el estado del teléfono y de la licencia. En **Informe de soporte** puedes consultar cuándo cambió el estado térmico. La [guía de uso](guia-de-uso.md) explica cómo preparar la prueba.
+
 ## 0.41.5 · Opcional desde el 31 de diciembre de 2026
 
 Después de una pausa por calor, TYD vuelve a comprobar la temperatura antes de permitir que grabes mientras exportas. Puedes seguir el estado en **Revisión del evento**. En el POCO X6 Pro con Android 16, la app también comprueba si los sensores detectan calor aunque el aviso de Android todavía indique un estado normal.

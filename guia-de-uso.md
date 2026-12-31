@@ -1,6 +1,6 @@
 # Guía de uso de TYD 360
 
-## Actualización opcional 0.41.5
+## Actualización opcional 0.41.6
 
 Descarga la actualización desde [Mi cuenta](https://eventos.tydgroup.com.co/). Conserva la instalación actual y espera a terminar el evento. La actualización mantiene el plan de la cuenta.
 
@@ -13,6 +13,17 @@ Si ves **Exportación entre tomas**, lee el motivo debajo del aviso. En **Rendim
 Con la 0.41.5, cuando baja la temperatura, mantén TYD abierta. La app espera 30 segundos de lecturas estables y vuelve a comprobar el teléfono antes de recuperar la simultánea. Si el aviso de calor regresa, la espera empieza de nuevo. No hace falta cambiar de modo.
 
 Para comprobar tu equipo antes del evento, abre **Rendimiento → Repetir prueba** o **Probar este teléfono**. Pulsa **Iniciar prueba** y apunta la cámara a un objeto. TYD graba dos clips cortos, comprueba si puede exportar el primero mientras graba el segundo y descarta los clips. Al terminar aplica **Alto rendimiento** o **Básico**. Puedes revisar el ajuste en **Rendimiento → Modo**.
+
+## Prueba de resistencia
+
+Si tu plan incluye grabación simultánea, usa **Rendimiento → Prueba de resistencia** para ensayar antes de un evento. La prueba corta sigue siendo la que recomienda el modo de rendimiento.
+
+1. Termina las exportaciones pendientes y coloca el teléfono en un soporte estable, ventilado y sin sol directo. Apunta a un objeto sin personas ni datos privados. Puedes dejar la plataforma quieta.
+2. Elige **30 min** para 40 turnos o **60 min** para 80. Usa la música que ya elegiste o selecciona un archivo local de al menos 10 segundos.
+3. Pulsa **Iniciar prueba** y deja TYD abierta. Cada 45 segundos intentará grabar 7 segundos y montar un video con Rampa 360, regreso, GIF y música. Para terminar antes, pulsa **Detener prueba**. Salir de la cámara también interrumpe el ensayo.
+4. Vuelve a **Rendimiento → Última prueba de resistencia** para consultar las exportaciones, los FPS, la temperatura de batería y las pausas. Si hay turnos omitidos, revisa qué estaba pasando en ese momento. Una exportación larga puede ocupar el turno siguiente.
+
+Los clips de prueba se borran. La app conserva el último informe de esta cuenta en el teléfono. Puedes borrarlo desde **Rendimiento → Informe de soporte → Borrar**, junto con los demás registros de diagnóstico. El resultado depende de las condiciones del ensayo. La luz, el calor y la carga del teléfono pueden cambiar durante un evento.
 
 ## Aviso de temperatura en el POCO X6 Pro
 
