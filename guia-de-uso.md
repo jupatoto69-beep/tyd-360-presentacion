@@ -1,17 +1,17 @@
 # Guía de uso de TYD 360
 
-## Actualización opcional 0.39.0
+## Actualización opcional 0.41.2
 
 Descarga la actualización desde [Mi cuenta](https://eventos.tydgroup.com.co/). Conserva la instalación actual y espera a terminar el evento. La actualización mantiene el plan de la cuenta.
 
-## Aviso de temperatura en el POCO X6 Pro · 0.41.2 en pruebas
+## Aviso de temperatura en el POCO X6 Pro
 
 Si aparece **Comprobando sensores**, deja abierta la cabina unos 30 segundos. En algunos POCO X6 Pro con Android 16, el aviso de calor puede seguir activo aunque el teléfono ya se haya enfriado.
 
 - **Modo preventivo** permite grabar una toma y esperar a que termine de exportarse para hacer la siguiente. La prueba de rendimiento queda en pausa.
 - Si sigue la pausa por calor o el teléfono se siente caliente, detén las tomas y deja que se enfríe. Si vuelve a pasar con el equipo frío, revisa **Rendimiento → Informe de soporte**.
 
-## Cuenta y cambio de teléfono · 0.41.1 en pruebas
+## Cuenta y cambio de teléfono
 
 Antes del evento, activa la fecha y hora automáticas y comprueba el acceso en **Mi cuenta → Validar sesión**. Si usas un pase Evento y reinicias el teléfono, vuelve a validar con internet.
 
